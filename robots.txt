@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Every Hive site keeps its own sitemap. Rebuilt with the Hive repos list.
+Sitemap: https://webercountyhive-coder.github.io/referendum/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/UIPA/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/Data-Centers/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/utah-public-meetings/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/countyofficials/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/Nuclear-Energy/sitemap.xml
+Sitemap: https://webercountyhive-coder.github.io/-Political-Pedigrees/sitemap.xml
